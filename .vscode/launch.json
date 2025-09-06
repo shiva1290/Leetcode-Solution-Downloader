@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/shivagupta/Leetcode/leetcode_github_repo/1-two-sum",
+      "program": "/Users/shivagupta/Leetcode/leetcode_github_repo/1-two-sum/build/Debug/outDebug"
+    }
+  ]
+}
